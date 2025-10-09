@@ -15,6 +15,9 @@ A real-time dashboard displaying the status of the 3D printers at the Clemson Ma
 The script works currently from reading the excel sheet located here: https://docs.google.com/spreadsheets/d/13ukI4J5AQtzbRLEfyYABIhA7jCMH7g53veYQPVC5CWU
 and reformating it into an easy to view and nice dashboard hosted on my github page.
 
+I am not utilizing the appscript integration for now and rather reading from the sharable csv link that google sheets allows you to generate. 
+Eventually someone should integrate this system directly with the rasberry Pi and bypass the google sheet for a more robust system.
+
 ## 📁 Files
 
 - **printer-status.html** - Main dashboard (requires Google Apps Script setup)
